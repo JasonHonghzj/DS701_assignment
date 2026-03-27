@@ -1,0 +1,38 @@
+.env
+.env.*
+*.env
+
+# ===== Editor / IDE =====
+.vscode/
+.idea/
+*.suo
+*.user
+*.swp
+*.swo
+
+# ===== Logs =====
+*.log
+logs/
+
+# ===== Temporary files =====
+*.tmp
+*.temp
+*.bak
+*.cache
+
+
+# ===== Runtime / cache =====
+__pycache__/
+*.pyc
+*.pyo
+
+# ===== Virtual environments =====
+.venv/
+venv/
+env/
+
+# ===== Archives =====
+*.zip
+*.tar
+*.gz
+
